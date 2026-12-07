@@ -2,9 +2,8 @@
 // on the site ([data-app-store]) points there once it's set, and the waitlist form goes away.
 // Until then the buttons lead to the waitlist on the home page, and [data-app-store-note]
 // elements swap to their pre-launch wording.
-// Once it's live, also give each page Safari's Smart App Banner in <head>:
-//   <meta name="apple-itunes-app" content="app-id=<ID>">
-const APP_STORE_ID = "";
+// Each page also carries Safari's Smart App Banner in <head> with the same ID.
+const APP_STORE_ID = "6828048308";
 
 for (const button of document.querySelectorAll("[data-app-store]")) {
   if (APP_STORE_ID) {
